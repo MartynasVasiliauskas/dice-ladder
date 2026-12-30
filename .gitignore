@@ -13,3 +13,8 @@ assets/reference/
 
 # Local Claude settings
 .claude/settings.local.json
+
+# Not part of the game (kept locally only)
+tools/
+assets/source/
+.claude/

@@ -15,7 +15,7 @@ export const ROLL_X = -0.9;      // where the dealer's dice land
 export const padZ = (tier) => 1.65 - (tier - 1) * 1.1;
 
 // ---- The party (art from the character sheets) ----
-// Files live in assets/chars/<key>_back_upper.png (player) and <key>_portrait.png (thumbnails).
+// Files live in assets/chars/<key>_front_upper.png (player) and <key>_portrait.png (thumbnails).
 export const CHARACTERS = [
   { key: 'kazimieras', name: 'Kazimieras', desc: 'blond elf' },
   { key: 'martinius',  name: 'Martinius',  desc: 'horned, mallet' },
